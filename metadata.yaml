@@ -24,6 +24,6 @@ org:
   name: "Swift W3C"
   description: "Swift implementations of W3C specifications — part of the Swift Institute ecosystem."
   email: "coen@coenttb.com"
-  blog: "https://swift-institute.org"
+  blog: "https://github.com/swift-institute"
   twitter: "coenttb"
   location: "Netherlands"
