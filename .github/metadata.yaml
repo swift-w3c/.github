@@ -3,3 +3,4 @@
 description: "Organization-level community-health defaults for swift-w3c."
 readme:
   family: G
+layer: standards
